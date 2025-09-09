@@ -1,0 +1,29 @@
+{
+    "ros.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/bjoernkleinwaechter/ros2_ws/install/turtle_sim_catch_them_all/lib/python3.12/site-packages",
+        "/home/bjoernkleinwaechter/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/bjoernkleinwaechter/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/bjoernkleinwaechter/ros2_ws/install/turtle_sim_catch_them_all/lib/python3.12/site-packages",
+        "/home/bjoernkleinwaechter/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/bjoernkleinwaechter/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "editor.rulers": [
+        120
+    ],
+    "cSpell.words": [
+        "bringup",
+        "rgba",
+        "rosgraph",
+        "rviz",
+        "stddev",
+        "urdf",
+        "xacro"
+    ],
+    "cmake.sourceDirectory": "/home/bjoernkleinwaechter/first_robot_ws/src/my_robot_description",
+
+}
